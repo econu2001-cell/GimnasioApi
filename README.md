@@ -99,16 +99,20 @@ dotnet run
 
 La API mostrará en la terminal la dirección local donde está escuchando.
 
-## 10. Pruebas con Postman
+## 10. Evidencias de pruebas
 
-Para probar la API:
+Se realizaron pruebas de funcionamiento de la API utilizando Postman, verificando los endpoints, la autenticación mediante JWT, los permisos según los roles y las operaciones disponibles.
 
-1. Iniciar sesión mediante el endpoint `POST /api/auth/login`.
-2. Copiar el token JWT generado.
-3. En las solicitudes protegidas, seleccionar Authorization.
-4. Elegir Bearer Token y pegar el token.
-5. Enviar las solicitudes GET, POST, PUT y DELETE según el endpoint.
+Se comprobaron las siguientes funcionalidades:
 
+1. Inicio de sesión correcto e incorrecto.
+2. Acceso a las rutas según los roles ADMIN, ENTRENADOR y SOCIO.
+3. Registro, consulta, actualización y desactivación de socios, entrenadores, membresías y ejercicios.
+4. Registro y consulta de asistencias.
+5. Consulta del historial de asistencias y planes de entrenamiento.
+6. Validación de datos y manejo centralizado de excepciones.
+
+Las evidencias de estas pruebas se encuentran en la carpeta `Pruebas_Postman`, que contiene las capturas de pantalla de los resultados obtenidos.
 ## 11. Manejo de excepciones
 
 El proyecto implementa un middleware de excepciones que centraliza el tratamiento de errores. También contempla errores relacionados con restricciones de SQL Server, como registros duplicados y relaciones entre tablas.
